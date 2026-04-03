@@ -1,0 +1,7 @@
+pyrogram
+pytgcalls>=0.9.3
+fastapi
+uvicorn
+jinja2
+sqlalchemy
+ffmpeg-python

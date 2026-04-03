@@ -1,0 +1,10 @@
+# MelodyBot Configuration File
+
+API_ID = 30836681  # Replace with your API_ID
+API_HASH = "1c8a1a16a0b66fd24108b24dae8c8a26"
+BOT_TOKEN = "8578104219:AAHyEt9sk5O_3lqLUMrxeAohZD3t-Hja97M"
+SESSION_STRING = "BQHWh8kAMUOiPKmtWBm7EG7uFW7u1dLwpiEK_X1K94R1X2UfKHy6ObWIUJlTos56i_J8KUM5B84A2j0SVI8FQ9SQJ-fUGUgy9nM8CKzb3Pg03yZJI_FDr2zScy444gfeEyU1fkRE3nnGDMX1S53SraSYX4a0lRuTVa__NDcqBHwoDaZ_ILGPoobbmJYWRl9Kdw-Bv5ENgbLelWrpoX3cwpibLIJaETrv4luQyrpY3e_QtRzTm4BeX4pjdlCObi52qin--Pr5mX9EYIKoICXuPWSzUlVnouSFuTCvmqxur8N_TbITKz3Aalq1UH3A5sNJNYQFviIKjcGiP-jCg6-0-Gq0GIVH3wAAAAHOGaVXAA"
+
+# Database Configuration
+# This uses SQLite by default. Change this if you switch to PostgreSQL/MySQL
+DATABASE_URL = None
